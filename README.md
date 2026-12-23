@@ -43,6 +43,7 @@ Commits made by Claude carry a `Co-Authored-By: Claude` line.
 ├── style.css              # design
 ├── figure.js              # Figure 1
 ├── menu.js                # highlights the current section in the menu
+├── robots.txt             # asks search engines to skip the PDFs and images
 ├── headshot.jpg
 ├── cv.png                 # picture of the CV shown on the page
 ├── Talia-Fabregas-CV.pdf

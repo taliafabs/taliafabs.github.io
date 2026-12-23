@@ -90,6 +90,11 @@ pdftoppm -r 170 -png -singlefile Talia-Fabregas-CV.pdf cv
 
 The picture shows one page. If the CV gets longer, ask Claude to add the others.
 
+## Search engines
+
+The site currently asks search engines not to list it. To let them list it,
+delete the `robots` line near the top of `index.html` and delete `robots.txt`.
+
 ## Keep the AI disclosure accurate
 
 The footer says that Claude drafted the text. Once I write parts myself, change

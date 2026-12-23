@@ -1,0 +1,8 @@
+# Asks search engines not to read the PDFs and images.
+# index.html is left out on purpose: search engines have to read it
+# to see its "noindex" tag.
+User-agent: *
+Disallow: /Talia-Fabregas-CV.pdf
+Disallow: /reports/
+Disallow: /cv.png
+Disallow: /headshot.jpg
