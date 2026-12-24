@@ -6,7 +6,7 @@ html{scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "STIX Two Text","Times New Roman",serif;overflow-x:clip}
 a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--link);outline-offset:3px}
-.w{max-width:900px;margin-inline:auto;padding-inline:max(4vw,18px)}
+.w{padding-inline:max(5vw,18px)}
 header{background:var(--side);padding-block:40px 34px}
 .id{display:grid;grid-template-columns:180px minmax(0,1fr);gap:0 36px;align-items:center}
 .me{display:block;width:100%;height:auto;border-radius:50%}
@@ -20,10 +20,12 @@ main{padding-top:40px}
 h1,h2,h3,h4,p,ul{margin:0}h1,h2,h3,h4{font-weight:600;line-height:1.25}
 section+section{margin-top:44px}
 h2{font-size:25px;border-bottom:1px solid var(--rule);padding-bottom:5px;margin-bottom:14px}
-p{max-width:68ch}p+p{margin-top:.8em}
+p+p{margin-top:.8em}
 h3{font-size:20px}h4{font-size:18px}
 .meta{color:var(--soft)}.meta+p{margin-top:4px}
 .item+.item{margin-top:24px}.links{display:flex;flex-wrap:wrap;gap:0 18px}.links a{padding-block:5px}
+/* Text fills the window. The figure and CV picture stop growing at 1400px so they stay sharp. */
+figure,.sheet{max-width:1400px}
 figure{margin:28px 0 0;border-block:1px solid var(--rule);padding-block:20px}
 .panels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .panels div{text-align:center;font-size:16px;line-height:1.3}
@@ -33,7 +35,7 @@ figcaption{margin-top:14px;font-size:16px;line-height:1.45}
 input[type=range]{width:100%;height:36px;margin:0;accent-color:var(--link)}
 .chk{display:flex;gap:9px;align-items:center;min-height:44px}.chk input{width:19px;height:19px;margin:0;accent-color:var(--link)}
 .sheet{display:block;border:1px solid var(--rule);margin-bottom:10px}.sheet img{display:block;width:100%;height:auto}
-footer{border-top:1px solid var(--rule);margin-block:52px 40px;padding-top:14px;font-size:15px;color:var(--soft)}footer p{max-width:none}
+footer{border-top:1px solid var(--rule);margin-block:52px 40px;padding-top:14px;font-size:15px;color:var(--soft)}
 @media(max-width:700px){.panels{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){header{padding-block:24px 18px}.id{grid-template-columns:112px minmax(0,1fr);gap:0 18px;align-items:start}h1{font-size:28px}header p{font-size:16px}header ul{grid-column:1/-1;gap:0 20px}.id>div{display:contents}.id .t{display:block}nav .w{gap:0 20px}nav a{font-size:17px}main{padding-top:30px}}
 @media print{nav,figure{display:none}header{padding:0}}
